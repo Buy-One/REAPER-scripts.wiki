@@ -3,10 +3,14 @@
 * BuyOne_Move edit cursor to snap offset cursor;  fades;  take, stretch markers; media cues; razor edit area edges_META.lua
 * BuyOne_Snap edit cursor to item edges, snap offset, fades within X ms across tracks (see settings).lua
 
+***
+
 ### Envelopes
 
 * BuyOne_(Un)Collapse envelope lanes_META.lua
 * BuyOne_Move selected FX envelope in track to top_bottom_upwards_downwards_META.lua
+
+***
 
 ### FX
 
@@ -38,7 +42,7 @@
 	* BuyOne_Lock FX and FX chains - append or remove lock tag (guide inside).lua
 	* BuyOne_Lock FX and FX chains (guide inside).lua
 
-
+***
 
 ### Item editing
 
@@ -55,12 +59,14 @@
 * BuyOne_Split selected MIDI item at every note or chord.lua
 * BuyOne_Swap 2 items (select both).lua
 
+***
 
 ### Item properties
 
 * BuyOne_Apply fade-in, fade-out and crossfade to selected items.lua
 * BuyOne_Fade presets.lua
 
+***
 
 ### Markers & Regions
 
@@ -71,6 +77,7 @@
 * BuyOne_Skip marker(s) or region(s) with the keyword in the name.lua
 * BuyOne_Sort by length region bars displayed in lanes (respecting time sel.).lua
 
+***
 
 ### MIDI
 
@@ -111,6 +118,7 @@
 	* BuyOne_Move pitch cursor to the note starting at edit cursor.lua
 	* BuyOne_Select only notes at pitch cursor.lua
 
+***
 
 ### Misc
 
@@ -156,6 +164,7 @@
 	* BuyOne_Scroll TCP and MCP with variable speed.lua
 	* BuyOne_Scroll up with variable speed.lua
 
+***
 
 ### Project properties
 
@@ -164,23 +173,27 @@
 * BuyOne_Load instance of current project in another tab.lua
 * BuyOne_Open recent projects in new tab (settings inside).lua
 
+***
 
 ### Rendering
 
 * BuyOne_Play a file when rendering is finished (guide inside).lua
 * BuyOne_Render each item in place separately (guide inside).lua
 
+***
 
 ### Takes
 
 * BuyOne_Randomize active take in items (settings inside).lua
 * BuyOne_Reverse order of all takes in items.lua
 
+***
 
 ### Time selection
 
 * BuyOne_Create time selection between two marked points from the closest to cursor on the left (guide inside).lua
 
+***
 
 ### Tracks
 
