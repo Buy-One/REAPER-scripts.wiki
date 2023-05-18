@@ -1,0 +1,197 @@
+### Cursor
+
+* BuyOne_Move edit cursor to snap offset cursor;  fades;  take, stretch markers; media cues; razor edit area edges_META.lua
+* BuyOne_Snap edit cursor to item edges, snap offset, fades within X ms across tracks (see settings).lua
+
+### Envelopes
+
+* BuyOne_(Un)Collapse envelope lanes_META.lua
+* BuyOne_Move selected FX envelope in track to top_bottom_upwards_downwards_META.lua
+
+### FX
+
+* BuyOne_FX presets menu (guide inside).lua
+* BuyOne_Generate .reabank file from FX preset list.lua
+* BuyOne_Insert selected FX or FX chain presets in OR copy focused FX to selected objects.lua
+* BuyOne_Link two FX parameters via parameter modulation (guide inside).lua
+* BuyOne_List all linked FX parameters in the project.lua
+* BuyOne_Load FX chain on selected objects via file dialogue (guide inside).lua
+* BuyOne_Restore FX windows after screenset change (see settings).lua
+* BuyOne_Toggle (Un)Bypass input FX for selected tracks.lua
+* BuyOne_Toggle bypass;offline state of all FX in a focused;selected item;take + visual indication (guide inside).lua
+* BuyOne_Update FX chain at object selection when one FX window at a time enabled.lua
+* BuyOne_(Un)Tag FX with (in)active envelopes (settings inside).lua
+* BuyOne_(Un)Tag FX with (in)active parameter modulation (sett. inside).lua
+
+	#### _BuyOne_FX preset navigation_
+
+	* BuyOne_Cycle through focused FX presets backwards (guide inside).lua
+	* BuyOne_Cycle through focused FX presets forward (guide inside).lua
+	* BuyOne_Dedicated FX presets backwards switcher (FX ID dependent) (guide inside).lua
+	* BuyOne_Dedicated FX presets backwards switcher (TAG dependent) (guide inside).lua
+	* BuyOne_Dedicated FX presets forward switcher (FX ID dependent) (guide inside).lua
+	* BuyOne_Dedicated FX presets forward switcher (TAG dependent) (guide inside).lua
+	* BuyOne_Extract focused FX preset count, list, active preset number and name.lua
+		
+	#### _BuyOne_Lock FX and FX chains_
+
+	* BuyOne_Lock FX and FX chains - append or remove lock tag (guide inside).lua
+	* BuyOne_Lock FX and FX chains (guide inside).lua
+
+
+
+### Item editing
+
+* BuyOne_Create pitch-rate (vari-speed) take envelope and render to new take.lua
+* BuyOne_Delete selected item(s) and select next or previous (settings inside).lua
+* BuyOne_Exclusively solo or mute only selected grouped items (settings inside).lua
+* BuyOne_Explode MIDI note rows (pitch) to new items (keyboard note order).lua
+* BuyOne_Explode multichannel MIDI to new one-channel items obeying keyboard note order.lua
+* BuyOne_Manipulate overlapping items in lanes.lua
+* BuyOne_Move items from one track to many or from many to one.lua
+* BuyOne_Propagate items in current region to other regions by name, color or index.lua
+* BuyOne_Ripple edit per track when selected item length changes (settings inside).lua
+* BuyOne_Split grouped items keeping splits in the same group as the originals.lua
+* BuyOne_Split selected MIDI item at every note or chord.lua
+* BuyOne_Swap 2 items (select both).lua
+
+
+### Item properties
+
+* BuyOne_Apply fade-in, fade-out and crossfade to selected items.lua
+* BuyOne_Fade presets.lua
+
+
+### Markers & Regions
+
+* BuyOne_Insert project marker with current timestamp at edit;mouse cursor (options).lua
+* BuyOne_Insert take marker with current timestamp at edit;mouse cursor in selected items;takes (options).lua
+* BuyOne_Set markers and-or regions to random color(s).lua
+* BuyOne_Set region at play or edit cursor to a predefined color.lua
+* BuyOne_Skip marker(s) or region(s) with the keyword in the name.lua
+* BuyOne_Sort by length region bars displayed in lanes (respecting time sel.).lua
+
+
+### MIDI
+
+* BuyOne_Convert selected notes to dotted (settings inside).lua
+* BuyOne_Copy or Move all notes and-or other MIDI events to specified MIDI channels.lua
+* BuyOne_Copy or Move selected notes and-or other MIDI events in visible lanes to specified MIDI channels.lua
+* BuyOne_Insert note at constant velocity depending on dummy toggle scripts.lua
+* BuyOne_Insert note at constant velocity set via a dialogue (guide inside).lua
+* BuyOne_Insert or edit MIDI event at edit cursor (see settings).lua
+* BuyOne_Move selected notes to a new MIDI item.lua
+* BuyOne_Paste notes at edit cursor obeying pitch cursor position.lua
+* BuyOne_Switch to next;previous active CC envelope_META.lua
+* BuyOne_Time selection - set start ; end point.lua
+
+	#### _BuyOne_Move pitch cursor_
+
+	* BuyOne_Add notes at pitch cursor to selection.lua
+	* BuyOne_Deselect only notes at pitch cursor.lua
+	* BuyOne_Move edit and pitch cursors to the next note relative to edit cursor.lua
+	* BuyOne_Move edit and pitch cursors to the previous note relative to edit cursor.lua
+	* BuyOne_Move pitch cursor to selected note.lua
+	* BuyOne_Move pitch cursor to the first note left of edit cursor.lua
+	* BuyOne_Move pitch cursor to the first note right of edit cursor.lua
+	* BuyOne_Move pitch cursor to the first note.lua
+	* BuyOne_Move pitch cursor to the first of selected notes.lua
+	* BuyOne_Move pitch cursor to the highest note left of edit cursor.lua
+	* BuyOne_Move pitch cursor to the highest note right of edit cursor.lua
+	* BuyOne_Move pitch cursor to the highest note.lua
+	* BuyOne_Move pitch cursor to the highest of selected notes.lua
+	* BuyOne_Move pitch cursor to the last note.lua
+	* BuyOne_Move pitch cursor to the last of selected notes.lua
+	* BuyOne_Move pitch cursor to the lowest note left of edit cursor.lua
+	* BuyOne_Move pitch cursor to the lowest note right of edit cursor.lua
+	* BuyOne_Move pitch cursor to the lowest note.lua
+	* BuyOne_Move pitch cursor to the lowest of selected notes.lua
+	* BuyOne_Move pitch cursor to the note ending at edit cursor.lua
+	* BuyOne_Move pitch cursor to the note nearest to or under edit cursor.lua
+	* BuyOne_Move pitch cursor to the note starting at edit cursor.lua
+	* BuyOne_Select only notes at pitch cursor.lua
+
+
+### Misc
+
+* BuyOne_Adjust track, item, envelope points, FX parameters with mousewheel.lua
+* BuyOne_Check length of custom action(s).lua
+* BuyOne_Duplicate selected tracks, media or automation items with input box.lua
+* BuyOne_Dynamic ReaperMenu (guide inside).lua
+* BuyOne_Scroll horizontally and;or move loop and;or time selection by user defined interval.lua
+* BuyOne_Select source object of a focused FX chain or FX window.lua
+* BuyOne_Select track of the currently focused track FX window.lua
+
+	#### _BuyOne_Convert custom actions to Lua ReaScript_
+
+	* BuyOne_Convert custom action to Lua ReaScript.lua
+	* BuyOne_Convert custom actions in batch to Lua ReaScripts or dump as Lua code.lua
+	* BuyOne_Convert filtered custom actions to Lua ReaScripts or dump as Lua code.lua
+
+	#### _BuyOne_Cursor toggleable docked toolbars_
+
+	* BuyOne_Cursor toggleable sidebars (settings inside).lua
+	* BuyOne_Cursor toggleable toolbar at top of main window.lua
+	* BuyOne_Cursor toggleable Toolbar Docker (settings inside).lua
+	* BuyOne_Cursor toggleable Toolbar Docker simpler (settings inside).lua
+	* BuyOne_Cursor toggleable Toolbar Docker simplest.lua
+
+	#### _BuyOne_Exclusive dummy toggles_
+
+	* BuyOne_Exclusive dummy toggle - spawn new script.lua
+	* BuyOne_Exclusive dummy toggle startup script.lua
+	* BuyOne_Exclusive dummy toggles_META.lua
+
+	#### _BuyOne_REAPER Profile terminal_
+
+	* BuyOne_REAPER Profile terminal (autosave all) (guide inside).lua
+	* BuyOne_REAPER Profile terminal (guide inside).lua
+
+	#### _BuyOne_Variable speed scrolling_
+
+	* BuyOne_Scroll down with variable speed.lua
+	* BuyOne_Scroll horizontally with variable speed.lua
+	* BuyOne_Scroll left with variable speed.lua
+	* BuyOne_Scroll right with variable speed.lua
+	* BuyOne_Scroll TCP and MCP with variable speed.lua
+	* BuyOne_Scroll up with variable speed.lua
+
+
+### Project properties
+
+* BuyOne_Close tab or quit REAPER without Save prompt (see settings).lua
+* BuyOne_Export project tabs and import from dump (settings inside).lua
+* BuyOne_Load instance of current project in another tab.lua
+* BuyOne_Open recent projects in new tab (settings inside).lua
+
+
+### Rendering
+
+* BuyOne_Play a file when rendering is finished (guide inside).lua
+* BuyOne_Render each item in place separately (guide inside).lua
+
+
+### Takes
+
+* BuyOne_Randomize active take in items (settings inside).lua
+* BuyOne_Reverse order of all takes in items.lua
+
+
+### Time selection
+
+* BuyOne_Create time selection between two marked points from the closest to cursor on the left (guide inside).lua
+
+
+### Tracks
+
+* BuyOne_(Re)Store Mixer scroll position per project.lua
+* BuyOne_Automatically increase height of selected tracks, decrease others'.lua
+* BuyOne_Mute empty tracks with FX and optionally set their FX offline (guide inside).lua
+* BuyOne_Navigate to track send destination or receive source track via menu.lua
+* BuyOne_Save track template with items selected or within time selection.lua
+* BuyOne_Save-Load window set #1-10 with Mixer scroll position_META.lua
+* BuyOne_Scroll named track into view in the Mixer (guide inside).lua
+* BuyOne_Scroll to or exclusively show track(s) by name or index.lua
+* BuyOne_Set sends;receives in selected tracks to the next mode (relative to the current).lua
+* BuyOne_Set sends;receives in selected tracks to the same mode and cycle through the modes.lua
+* BuyOne_Track embedded notes displayed as a tooltip.lua
