@@ -1,18 +1,18 @@
-### Cursor
+### [Cursor](https://github.com/Buy-One/REAPER-scripts/tree/main/Cursor)
 
 * BuyOne_Move edit cursor to snap offset cursor;  fades;  take, stretch markers; media cues; razor edit area edges_META.lua
 * BuyOne_Snap edit cursor to item edges, snap offset, fades within X ms across tracks (see settings).lua
 
 ***
 
-### Envelopes
+### [Envelopes](https://github.com/Buy-One/REAPER-scripts/tree/main/Envelopes)
 
 * BuyOne_(Un)Collapse envelope lanes_META.lua
 * BuyOne_Move selected FX envelope in track to top_bottom_upwards_downwards_META.lua
 
 ***
 
-### FX
+### [FX](https://github.com/Buy-One/REAPER-scripts/tree/main/FX)
 
 * BuyOne_FX presets menu (guide inside).lua
 * BuyOne_Generate .reabank file from FX preset list.lua
@@ -27,7 +27,7 @@
 * BuyOne_(Un)Tag FX with (in)active envelopes (settings inside).lua
 * BuyOne_(Un)Tag FX with (in)active parameter modulation (sett. inside).lua
 
-	#### _BuyOne_FX preset navigation_
+	#### [_BuyOne_FX preset navigation_](https://github.com/Buy-One/REAPER-scripts/tree/main/FX/BuyOne_FX%20preset%20navigation)
 
 	* BuyOne_Cycle through focused FX presets backwards (guide inside).lua
 	* BuyOne_Cycle through focused FX presets forward (guide inside).lua
@@ -37,14 +37,14 @@
 	* BuyOne_Dedicated FX presets forward switcher (TAG dependent) (guide inside).lua
 	* BuyOne_Extract focused FX preset count, list, active preset number and name.lua
 		
-	#### _BuyOne_Lock FX and FX chains_
+	#### [_BuyOne_Lock FX and FX chains_](https://github.com/Buy-One/REAPER-scripts/tree/main/FX/BuyOne_Lock%20FX%20and%20FX%20chains)
 
 	* BuyOne_Lock FX and FX chains - append or remove lock tag (guide inside).lua
 	* BuyOne_Lock FX and FX chains (guide inside).lua
 
 ***
 
-### Item editing
+### [Item editing](https://github.com/Buy-One/REAPER-scripts/tree/main/Item%20editing)
 
 * BuyOne_Create pitch-rate (vari-speed) take envelope and render to new take.lua
 * BuyOne_Delete selected item(s) and select next or previous (settings inside).lua
@@ -61,14 +61,14 @@
 
 ***
 
-### Item properties
+### [Item properties](https://github.com/Buy-One/REAPER-scripts/tree/main/Item%20properties)
 
 * BuyOne_Apply fade-in, fade-out and crossfade to selected items.lua
 * BuyOne_Fade presets.lua
 
 ***
 
-### Markers & Regions
+### [Markers & Regions](https://github.com/Buy-One/REAPER-scripts/tree/main/Markers%20%26%20Regions)
 
 * BuyOne_Insert project marker with current timestamp at edit;mouse cursor (options).lua
 * BuyOne_Insert take marker with current timestamp at edit;mouse cursor in selected items;takes (options).lua
@@ -79,7 +79,7 @@
 
 ***
 
-### MIDI
+### [MIDI](https://github.com/Buy-One/REAPER-scripts/tree/main/MIDI)
 
 * BuyOne_Convert selected notes to dotted (settings inside).lua
 * BuyOne_Copy or Move all notes and-or other MIDI events to specified MIDI channels.lua
@@ -92,7 +92,7 @@
 * BuyOne_Switch to next;previous active CC envelope_META.lua
 * BuyOne_Time selection - set start ; end point.lua
 
-	#### _BuyOne_Move pitch cursor_
+	#### [_BuyOne_Move pitch cursor_](https://github.com/Buy-One/REAPER-scripts/tree/main/MIDI/BuyOne_Move%20pitch%20cursor)
 
 	* BuyOne_Add notes at pitch cursor to selection.lua
 	* BuyOne_Deselect only notes at pitch cursor.lua
@@ -120,7 +120,7 @@
 
 ***
 
-### Misc
+### [Misc](https://github.com/Buy-One/REAPER-scripts/tree/main/Misc)
 
 * BuyOne_Adjust track, item, envelope points, FX parameters with mousewheel.lua
 * BuyOne_Check length of custom action(s).lua
@@ -130,13 +130,13 @@
 * BuyOne_Select source object of a focused FX chain or FX window.lua
 * BuyOne_Select track of the currently focused track FX window.lua
 
-	#### _BuyOne_Convert custom actions to Lua ReaScript_
+	#### [_BuyOne_Convert custom actions to Lua ReaScript_](https://github.com/Buy-One/REAPER-scripts/tree/main/Misc/BuyOne_Convert%20custom%20actions%20to%20Lua%20ReaScript)
 
 	* BuyOne_Convert custom action to Lua ReaScript.lua
 	* BuyOne_Convert custom actions in batch to Lua ReaScripts or dump as Lua code.lua
 	* BuyOne_Convert filtered custom actions to Lua ReaScripts or dump as Lua code.lua
 
-	#### _BuyOne_Cursor toggleable docked toolbars_
+	#### [_BuyOne_Cursor toggleable docked toolbars_](https://github.com/Buy-One/REAPER-scripts/tree/main/Misc/BuyOne_Cursor%20toggleable%20docked%20toolbars)
 
 	* BuyOne_Cursor toggleable sidebars (settings inside).lua
 	* BuyOne_Cursor toggleable toolbar at top of main window.lua
@@ -144,18 +144,18 @@
 	* BuyOne_Cursor toggleable Toolbar Docker simpler (settings inside).lua
 	* BuyOne_Cursor toggleable Toolbar Docker simplest.lua
 
-	#### _BuyOne_Exclusive dummy toggles_
+	#### [_BuyOne_Exclusive dummy toggles_](https://github.com/Buy-One/REAPER-scripts/tree/main/Misc/BuyOne_Exclusive%20dummy%20toggles)
 
 	* BuyOne_Exclusive dummy toggle - spawn new script.lua
 	* BuyOne_Exclusive dummy toggle startup script.lua
 	* BuyOne_Exclusive dummy toggles_META.lua
 
-	#### _BuyOne_REAPER Profile terminal_
+	#### [_BuyOne_REAPER Profile terminal_](https://github.com/Buy-One/REAPER-scripts/tree/main/Misc/BuyOne_REAPER%20Profile%20terminal)
 
 	* BuyOne_REAPER Profile terminal (autosave all) (guide inside).lua
 	* BuyOne_REAPER Profile terminal (guide inside).lua
 
-	#### _BuyOne_Variable speed scrolling_
+	#### [_BuyOne_Variable speed scrolling_](https://github.com/Buy-One/REAPER-scripts/tree/main/Misc/BuyOne_Variable%20speed%20scrolling)
 
 	* BuyOne_Scroll down with variable speed.lua
 	* BuyOne_Scroll horizontally with variable speed.lua
@@ -166,7 +166,7 @@
 
 ***
 
-### Project properties
+### [Project properties](https://github.com/Buy-One/REAPER-scripts/tree/main/Project%20properties)
 
 * BuyOne_Close tab or quit REAPER without Save prompt (see settings).lua
 * BuyOne_Export project tabs and import from dump (settings inside).lua
@@ -175,27 +175,27 @@
 
 ***
 
-### Rendering
+### [Rendering](https://github.com/Buy-One/REAPER-scripts/tree/main/Rendering)
 
 * BuyOne_Play a file when rendering is finished (guide inside).lua
 * BuyOne_Render each item in place separately (guide inside).lua
 
 ***
 
-### Takes
+### [Takes](https://github.com/Buy-One/REAPER-scripts/tree/main/Takes)
 
 * BuyOne_Randomize active take in items (settings inside).lua
 * BuyOne_Reverse order of all takes in items.lua
 
 ***
 
-### Time selection
+### [Time selection](https://github.com/Buy-One/REAPER-scripts/tree/main/Time%20selection)
 
 * BuyOne_Create time selection between two marked points from the closest to cursor on the left (guide inside).lua
 
 ***
 
-### Tracks
+### [Tracks](https://github.com/Buy-One/REAPER-scripts/tree/main/Tracks)
 
 * BuyOne_(Re)Store Mixer scroll position per project.lua
 * BuyOne_Automatically increase height of selected tracks, decrease others'.lua
