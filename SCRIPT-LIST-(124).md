@@ -160,6 +160,7 @@
 	* BuyOne_Scroll down with variable speed.lua
 	* BuyOne_Scroll horizontally with variable speed.lua
 	* BuyOne_Scroll left with variable speed.lua
+	* BuyOne_Multi-speed vertical scroll.lua
 	* BuyOne_Scroll right with variable speed.lua
 	* BuyOne_Scroll TCP and MCP with variable speed.lua
 	* BuyOne_Scroll up with variable speed.lua
