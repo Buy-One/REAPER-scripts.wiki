@@ -157,10 +157,11 @@
 
 	#### [_BuyOne_Variable speed scrolling_](https://github.com/Buy-One/REAPER-scripts/tree/main/Misc/BuyOne_Variable%20speed%20scrolling)
 
+	* BuyOne_Multi-speed horizontal scroll.lua
+	* BuyOne_Multi-speed vertical scroll.lua
 	* BuyOne_Scroll down with variable speed.lua
 	* BuyOne_Scroll horizontally with variable speed.lua
 	* BuyOne_Scroll left with variable speed.lua
-	* BuyOne_Multi-speed vertical scroll.lua
 	* BuyOne_Scroll right with variable speed.lua
 	* BuyOne_Scroll TCP and MCP with variable speed.lua
 	* BuyOne_Scroll up with variable speed.lua
