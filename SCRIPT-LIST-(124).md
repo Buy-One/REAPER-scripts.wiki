@@ -126,6 +126,7 @@
 * BuyOne_Check length of custom action(s).lua
 * BuyOne_Duplicate selected tracks, media or automation items with input box.lua
 * BuyOne_Dynamic ReaperMenu (guide inside).lua
+* BuyOne_Multi-action based on mouse cursor position in Arrange.lua
 * BuyOne_Scroll horizontally and;or move loop and;or time selection by user defined interval.lua
 * BuyOne_Select source object of a focused FX chain or FX window.lua
 * BuyOne_Select track of the currently focused track FX window.lua
