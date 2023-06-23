@@ -124,6 +124,7 @@
 
 * BuyOne_Adjust track, item, envelope points, FX parameters with mousewheel.lua
 * BuyOne_Check length of custom action(s).lua
+* * BuyOne_Cycle switch last focused toolbar to next or previous.lua
 * BuyOne_Duplicate selected tracks, media or automation items with input box.lua
 * BuyOne_Dynamic ReaperMenu (guide inside).lua
 * BuyOne_Multi-action based on mouse cursor position in Arrange.lua
