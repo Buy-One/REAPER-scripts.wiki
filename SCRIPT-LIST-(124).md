@@ -132,6 +132,11 @@
 * BuyOne_Select source object of a focused FX chain or FX window.lua
 * BuyOne_Select track of the currently focused track FX window.lua
 
+	#### [_BuyOne_Apply color to objects_](https://github.com/Buy-One/REAPER-scripts/tree/main/Misc/BuyOne_Apply%20color%20to%20objects)
+	* BuyOne_Apply color to objects (guide inside).lua
+	* BuyOne_Apply same random color to objects (guide inside).lua
+	* BuyOne_Apply different random colors to objects (guide inside).lua
+
 	#### [_BuyOne_Convert custom actions to Lua ReaScript_](https://github.com/Buy-One/REAPER-scripts/tree/main/Misc/BuyOne_Convert%20custom%20actions%20to%20Lua%20ReaScript)
 
 	* BuyOne_Convert custom action to Lua ReaScript.lua
