@@ -181,6 +181,7 @@
 * BuyOne_Export project tabs and import from dump (settings inside).lua
 * BuyOne_Load instance of current project in another tab.lua
 * BuyOne_Open recent projects in new tab (settings inside).lua
+* BuyOne_Project list menu.lua
 
 ***
 
