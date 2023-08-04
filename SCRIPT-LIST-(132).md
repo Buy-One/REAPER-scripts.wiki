@@ -51,7 +51,7 @@
 * BuyOne_Exclusively solo or mute only selected grouped items (settings inside).lua
 * BuyOne_Explode MIDI note rows (pitch) to new items (keyboard note order).lua
 * BuyOne_Explode multichannel MIDI to new one-channel items obeying keyboard note order.lua
-* BuyOne_Manipulate overlapping items in lanes.lua
+* BuyOne_Manipulate overlapping items in lanes_META.lua
 * BuyOne_Move items from one track to many or from many to one.lua
 * BuyOne_Propagate items in current region to other regions by name, color or index.lua
 * BuyOne_Ripple edit per track when selected item length changes (settings inside).lua
