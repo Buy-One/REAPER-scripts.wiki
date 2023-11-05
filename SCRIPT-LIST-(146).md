@@ -23,6 +23,8 @@
 * BuyOne_Insert selected FX or FX chain presets in OR copy focused FX to selected objects.lua
 * BuyOne_Link two FX parameters via parameter modulation (guide inside).lua
 * BuyOne_List all linked FX parameters in the project.lua
+* BuyOne_Move selected take FX down in the chain.lua
+* BuyOne_Move selected take FX up in the chain.lua
 * BuyOne_Load FX chain on selected objects via file dialogue (guide inside).lua
 * BuyOne_Restore FX windows after screenset change (see settings).lua
 * BuyOne_Shift RS5k instrument note map on selected track by semitones.lua
