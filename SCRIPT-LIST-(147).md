@@ -9,6 +9,7 @@
 
 * BuyOne_(Un)Collapse envelope lanes_META.lua
 * BuyOne_Move selected FX envelope in track to top_bottom_upwards_downwards_META.lua
+* BuyOne_Select envelope segment points under mouse cursor.lua
 * BuyOne_Select take Mute envelope.lua
 * BuyOne_Select take Pan envelope.lua
 * BuyOne_Select take Pitch envelope.lua
