@@ -28,6 +28,7 @@
 * BuyOne_Move selected take FX up in the chain.lua
 * BuyOne_Load FX chain on selected objects via file dialogue (guide inside).lua
 * BuyOne_Restore FX windows after screenset change (see settings).lua
+* BuyOne_Simplify FX names.lua
 * BuyOne_Shift RS5k instrument note map on selected track by semitones.lua
 * BuyOne_Shift RS5k instrument note map on selected track by white keys.lua
 * BuyOne_Temporary FX presets.lua
