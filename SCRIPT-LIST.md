@@ -1,4 +1,4 @@
-## 153
+## 154
 
 ### [Cursor](https://github.com/Buy-One/REAPER-scripts/tree/main/Cursor)
 
@@ -198,6 +198,7 @@
 
 * BuyOne_Close tab or quit REAPER without Save prompt (see settings).lua
 * BuyOne_Color ruler depending on play-record mode.lua
+* BuyOne_Color ruler if tracks are record armed.lua
 * BuyOne_Export project tabs and import from dump (settings inside).lua
 * BuyOne_Import metadata from media into the Project Render Metadata.lua
 * BuyOne_Load instance of current project in another tab.lua
