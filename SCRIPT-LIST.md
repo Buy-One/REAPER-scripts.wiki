@@ -1,8 +1,9 @@
-## 157
+## 158
 
 
 ### [Automation items](https://github.com/Buy-One/REAPER-scripts/tree/main/Automation%20items)
 
+* BuyOne_Insert automation item on selected envelope at item under edit cursor on designated track.lua
 * BuyOne_Insert automation item on selected envelope at item under mouse cursor.lua
 
 ***
