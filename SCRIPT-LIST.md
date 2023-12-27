@@ -1,4 +1,4 @@
-## 159
+## 160
 
 
 ### [Automation items](https://github.com/Buy-One/REAPER-scripts/tree/main/Automation%20items)
@@ -6,6 +6,7 @@
 * BuyOne_Insert automation item on selected envelope at item under edit cursor on designated track.lua
 * BuyOne_Insert automation item on selected envelope at item under mouse cursor.lua
 * BuyOne_Insert automation item on selected envelope at selected items on the same track.lua
+* BuyOne_Move, trim, stretch or shrink automation item and its contents_META.lua (31)
 
 ***
 
