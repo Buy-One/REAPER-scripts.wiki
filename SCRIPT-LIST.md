@@ -12,7 +12,7 @@
 
 ### [Cursor](https://github.com/Buy-One/REAPER-scripts/tree/main/Cursor)
 
-* BuyOne_Move edit cursor to snap offset cursor;  fades;  take, stretch markers; media cues; razor edit area edges_META.lua
+* BuyOne_Move edit cursor to snap offset cursor;  fades;  take, stretch markers; media cues; razor edit area and automation item edges_META.lua (18)
 * BuyOne_Snap edit cursor to item edges, snap offset, fades within X ms across tracks (see settings).lua
 
 ***
