@@ -1,4 +1,4 @@
-## 160
+## 161 (not counting individual scripts of META packages)
 
 
 ### [Automation items](https://github.com/Buy-One/REAPER-scripts/tree/main/Automation%20items)
@@ -158,6 +158,7 @@
 * BuyOne_Multi-action based on mouse cursor position relative to track or item.lua
 * BuyOne_Multi-context menu.lua
 * BuyOne_Multi-layer menu.lua
+* BuyOne_Prevent Arrange view going past markers with key words.lua
 * BuyOne_Scroll horizontally and;or move loop and;or time selection by user defined interval.lua
 * BuyOne_Select source object of a focused FX chain or FX window.lua
 * BuyOne_Select track of the currently focused track FX window.lua
