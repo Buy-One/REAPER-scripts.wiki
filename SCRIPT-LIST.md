@@ -250,7 +250,7 @@
 * BuyOne_Mute empty tracks with FX and optionally set their FX offline (guide inside).lua
 * BuyOne_Navigate to track send destination or receive source track via menu.lua
 * BuyOne_Save track template with items selected or within time selection.lua
-* BuyOne_Save-Load window set #1-10 with Mixer scroll position_META.lua
+* BuyOne_Save-Load window set #1-10 with Mixer scroll position_META.lua (10)
 * BuyOne_Scroll named track into view in the Mixer (guide inside).lua
 * BuyOne_Scroll to or exclusively show track(s) by name or index.lua
 * BuyOne_Set sends;receives in selected tracks to the next mode (relative to the current).lua
