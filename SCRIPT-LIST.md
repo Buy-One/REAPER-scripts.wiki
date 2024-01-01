@@ -115,7 +115,7 @@
 * BuyOne_Insert or edit MIDI event at edit cursor (see settings).lua
 * BuyOne_Move selected notes to a new MIDI item.lua
 * BuyOne_Paste notes at edit cursor obeying pitch cursor position.lua
-* BuyOne_Switch to next;previous active CC envelope_META.lua
+* BuyOne_Switch to next;previous active CC envelope_META.lua (2)
 * BuyOne_Time selection - set start ; end point.lua
 
 	#### [_BuyOne_Move pitch cursor_](https://github.com/Buy-One/REAPER-scripts/tree/main/MIDI/BuyOne_Move%20pitch%20cursor)
