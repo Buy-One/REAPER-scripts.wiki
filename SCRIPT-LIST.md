@@ -1,4 +1,4 @@
-## 162 (not counting individual scripts of META packages)
+## 163 (not counting individual scripts of META packages)
 
 
 ### [Automation items](https://github.com/Buy-One/REAPER-scripts/tree/main/Automation%20items)
@@ -220,6 +220,13 @@
 * BuyOne_Open recent projects in new tab (settings inside).lua
 * BuyOne_Project list menu.lua
 * BuyOne_Store last audio buffer size in project file and display warning if changed between sessions.lua
+
+***
+
+### [Razor Edit](https://github.com/Buy-One/REAPER-scripts/tree/main/Razor%20Edit)
+
+* BuyOne_Exclude item or envelope lanes from Razor Edit areas_META.lua (4)
+
 
 ***
 
