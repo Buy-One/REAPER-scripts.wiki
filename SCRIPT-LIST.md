@@ -1,4 +1,4 @@
-## 169 (not counting individual scripts of META packages)
+## 170 (not counting individual scripts of META packages)
 
 
 ### [Automation items](https://github.com/Buy-One/REAPER-scripts/tree/main/Automation%20items)
@@ -166,6 +166,7 @@
 * BuyOne_Scroll horizontally and;or move loop and;or time selection by user defined interval.lua
 * BuyOne_Select source object of a focused FX chain or FX window.lua
 * BuyOne_Select track of the currently focused track FX window.lua
+* BuyOne_Useless calculator.lua
 * 'Set default mouse modifier...' actions in Lua format (relevant for REAPER 7).zip
 
 	#### [_BuyOne_Apply color to objects_](https://github.com/Buy-One/REAPER-scripts/tree/main/Misc/BuyOne_Apply%20color%20to%20objects)
