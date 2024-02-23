@@ -100,7 +100,7 @@
 * BuyOne_Insert take marker with current timestamp at edit;mouse cursor in selected items;takes (options).lua
 * BuyOne_Move project marker to the edit cursor or to selected item start.lua
 * BuyOne_Remove gaps between regions.lua
-* BuyOne_Set markers and-or regions to random color(s).lua
+* BuyOne_Set markers and-or regions to random color(s) (all in one)_META.lua
 * BuyOne_Set region at play or edit cursor to a predefined color.lua
 * BuyOne_Skip marker(s) or region(s) with the keyword in the name.lua
 * BuyOne_Sort by length region bars displayed in lanes (respecting time sel.).lua
