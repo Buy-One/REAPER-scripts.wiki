@@ -27,6 +27,7 @@
 * BuyOne_Select take Pan envelope.lua
 * BuyOne_Select take Pitch envelope.lua
 * BuyOne_Select take Volume envelope.lua
+* BuyOne_Toggle visibility of non-selected envelopes.lua
 
 ***
 
