@@ -230,7 +230,7 @@
 
 ### [Razor Edit](https://github.com/Buy-One/REAPER-scripts/tree/main/Razor%20Edit)
 
-* BuyOne_Exclude item or envelope lanes from Razor Edit areas_META.lua (4)
+* BuyOne_Remove Razor Edit areas from item or envelope lanes_META.lua (8)
 * BuyOne_Create Razor edit area from cursor to mouse on envelope or item lane_META.lua (8)
 * BuyOne_(Re)Store Razor edit areas slots #1-5_META.lua (10)
 
