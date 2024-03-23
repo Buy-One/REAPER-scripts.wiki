@@ -1,4 +1,4 @@
-## 174 (not counting individual scripts of META packages)
+## 175 (not counting individual scripts of META packages)
 
 
 ### [Automation items](https://github.com/Buy-One/REAPER-scripts/tree/main/Automation%20items)
@@ -157,6 +157,7 @@
 * BuyOne_Cycle switch last focused toolbar to next or previous.lua
 * BuyOne_Duplicate selected tracks, media or automation items with input box.lua
 * BuyOne_Dynamic ReaperMenu (guide inside).lua
+* BuyOne_Extract and apply object color.lua
 * BuyOne_Extract download links (not for REAPER).lua
 * BuyOne_Multi-action based on mouse cursor position in Arrange.lua
 * BuyOne_Multi-action based on mouse cursor position relative to track or item.lua
