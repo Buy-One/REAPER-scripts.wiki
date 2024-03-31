@@ -260,9 +260,9 @@
 ### [Tracks](https://github.com/Buy-One/REAPER-scripts/tree/main/Tracks)
 
 * BuyOne_(Re)Store Mixer scroll position per project.lua
-* BuyOne_Apply folder parent track color to all child tracks.lua
 * BuyOne_Apply MCP layout to selected tracks.lua
 * BuyOne_Apply TCP layout to selected tracks.lua
+* BuyOne_Apply folder parent track color to all child tracks.lua
 * BuyOne_Automatically increase height of selected tracks, decrease others'.lua
 * BuyOne_Insert multiple new tracks automatically sending them to track specified in the settings.lua
 * BuyOne_Insert new track automatically sending it to track specified in the settings.lua
