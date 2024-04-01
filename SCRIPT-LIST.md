@@ -1,4 +1,4 @@
-## 177 (not counting individual scripts of META packages)
+## 179 (not counting individual scripts of META packages)
 
 
 ### [Automation items](https://github.com/Buy-One/REAPER-scripts/tree/main/Automation%20items)
@@ -272,6 +272,8 @@
 * BuyOne_Save-Load window set #1-10 with Mixer scroll position_META.lua (10)
 * BuyOne_Scroll named track into view in the Mixer (guide inside).lua
 * BuyOne_Scroll to or exclusively show track(s) by name or index.lua
+* BuyOne_Select MCP layout and insert new tracks.lua
+* BuyOne_Select TCP layout and insert new tracks.lua
 * BuyOne_Send selected tracks to designated track for monitoring.lua
 * BuyOne_Set sends;receives in selected tracks to the next mode (relative to the current).lua
 * BuyOne_Set sends;receives in selected tracks to the same mode and cycle through the modes.lua
