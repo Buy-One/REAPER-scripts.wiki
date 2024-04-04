@@ -1,4 +1,4 @@
-## 179 (not counting individual scripts of META packages)
+## 180 (not counting individual scripts of META packages)
 
 
 ### [Automation items](https://github.com/Buy-One/REAPER-scripts/tree/main/Automation%20items)
@@ -40,7 +40,7 @@
 * BuyOne_List all linked FX parameters in the project.lua
 * BuyOne_Move selected take FX down in the chain.lua
 * BuyOne_Move selected take FX up in the chain.lua
-* BuyOne_ReaControlMIDI navigate banks, programs_META.lua
+* BuyOne_ReaControlMIDI navigate banks, programs_META.lua (12)
 * BuyOne_Load FX chain on selected objects via file dialogue (guide inside).lua
 * BuyOne_Restore FX windows after screenset change (see settings).lua
 * BuyOne_Simplify FX names.lua
