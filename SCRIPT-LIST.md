@@ -1,4 +1,4 @@
-## 180 (not counting individual scripts of META packages)
+## 181 (not counting individual scripts of META packages)
 
 
 ### [Automation items](https://github.com/Buy-One/REAPER-scripts/tree/main/Automation%20items)
@@ -97,6 +97,7 @@
 
 ### [Markers & Regions](https://github.com/Buy-One/REAPER-scripts/tree/main/Markers%20%26%20Regions)
 
+* BuyOne_Duplicate project marker_META.lua (9)
 * BuyOne_Insert gaps between regions.lua
 * BuyOne_Insert project marker with current timestamp at edit;mouse cursor (options).lua
 * BuyOne_Insert take marker with current timestamp at edit;mouse cursor in selected items;takes (options).lua
