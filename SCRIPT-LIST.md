@@ -1,4 +1,4 @@
-## 182 (not counting individual scripts of META packages)
+## 184 (not counting individual scripts of META packages)
 
 
 ### [Automation items](https://github.com/Buy-One/REAPER-scripts/tree/main/Automation%20items)
@@ -263,6 +263,8 @@
 ### [Tracks](https://github.com/Buy-One/REAPER-scripts/tree/main/Tracks)
 
 * BuyOne_(Re)Store Mixer scroll position per project.lua
+* BuyOne_Adjust track pan at selected resolution with mousewheel.lua
+* BuyOne_Adjust track volume at selected resolution with mousewheel.lua
 * BuyOne_Apply MCP layout to selected tracks.lua
 * BuyOne_Apply TCP layout to selected tracks.lua
 * BuyOne_Apply folder parent track color to all child tracks.lua
