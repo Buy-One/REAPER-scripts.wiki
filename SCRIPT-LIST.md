@@ -162,6 +162,7 @@
 * BuyOne_Dynamic ReaperMenu (guide inside).lua
 * BuyOne_Extract and apply object color.lua
 * BuyOne_Extract download links (not for REAPER).lua
+* BuyOne_Lua syntax highlighter for forum posts.lua
 * BuyOne_Multi-action based on mouse cursor position in Arrange.lua
 * BuyOne_Multi-action based on mouse cursor position relative to track or item.lua
 * BuyOne_Multi-context menu.lua
