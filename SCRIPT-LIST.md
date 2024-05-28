@@ -1,4 +1,4 @@
-## 186 (not counting individual scripts of META packages)
+## 187 (not counting individual scripts of META packages)
 
 
 ### [Automation items](https://github.com/Buy-One/REAPER-scripts/tree/main/Automation%20items)
@@ -282,6 +282,7 @@
 * BuyOne_Select MCP layout and insert new tracks.lua
 * BuyOne_Select TCP layout and insert new tracks.lua
 * BuyOne_Send selected tracks to designated track for monitoring.lua
+* BuyOne_Send selected tracks to tracks specified in the settings.lua
 * BuyOne_Set sends;receives in selected tracks to the next mode (relative to the current).lua
 * BuyOne_Set sends;receives in selected tracks to the same mode and cycle through the modes.lua
 * BuyOne_Track embedded notes displayed as a tooltip.lua
