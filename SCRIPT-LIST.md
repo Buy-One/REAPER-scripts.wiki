@@ -40,7 +40,7 @@
 * BuyOne_List all linked FX parameters in the project.lua
 * BuyOne_Move selected take FX down in the chain.lua
 * BuyOne_Move selected take FX up in the chain.lua
-* BuyOne_ReaControlMIDI navigate banks, programs_META.lua (12)
+* BuyOne_ReaControlMIDI navigate banks, programs_META.lua (12 or 15 depending on REAPER build)
 * BuyOne_Load FX chain on selected objects via file dialogue (guide inside).lua
 * BuyOne_Restore FX windows after screenset change (see settings).lua
 * BuyOne_Simplify FX names.lua
