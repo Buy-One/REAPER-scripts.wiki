@@ -288,3 +288,5 @@
 * BuyOne_Set sends;receives in selected tracks to the next mode (relative to the current).lua
 * BuyOne_Set sends;receives in selected tracks to the same mode and cycle through the modes.lua
 * BuyOne_Track embedded notes displayed as a tooltip.lua
+* BuyOne_Track visibility menu.lua
+
