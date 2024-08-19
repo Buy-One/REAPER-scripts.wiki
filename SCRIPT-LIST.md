@@ -1,4 +1,4 @@
-## 189 (not counting individual scripts of META packages)
+## 198 (not counting individual scripts of META packages)
 
 
 ### [Automation items](https://github.com/Buy-One/REAPER-scripts/tree/main/Automation%20items)
@@ -205,6 +205,17 @@
 
 	* BuyOne_REAPER Profile terminal (autosave all) (guide inside).lua
 	* BuyOne_REAPER Profile terminal (guide inside).lua
+
+	#### [_BuyOne_Transcribing workflow_](https://github.com/Buy-One/REAPER-scripts/tree/main/Misc/BuyOne_Transcribing%20workflow)
+
+	* BuyOne_Transcribing - Create and manage segments (MAIN).lua
+	* BuyOne_Transcribing - Format converter.lua
+	* BuyOne_Transcribing - Generate Transcribing toolbar ReaperMenu file.lua
+	* BuyOne_Transcribing - Go to segment marker.lua
+	* BuyOne_Transcribing - Import SRT or VTT file as markers and SWS track Notes.lua
+	* BuyOne_Transcribing - Prepare transcript for rendering.lua
+	* BuyOne_Transcribing - Real time preview.lua
+	* BuyOne_Transcribing - Select Notes track based on marker at edit cursor.lua
 
 	#### [_BuyOne_Variable speed scrolling_](https://github.com/Buy-One/REAPER-scripts/tree/main/Misc/BuyOne_Variable%20speed%20scrolling)
 
