@@ -206,7 +206,7 @@
 	* BuyOne_REAPER Profile terminal (autosave all) (guide inside).lua
 	* BuyOne_REAPER Profile terminal (guide inside).lua
 
-	#### [_BuyOne_Transcribing A workflow_](https://github.com/Buy-One/REAPER-scripts/tree/main/Misc/BuyOne_Transcribing%20workflow%20A)
+	#### [_BuyOne_Transcribing workflow A_](https://github.com/Buy-One/REAPER-scripts/tree/main/Misc/BuyOne_Transcribing%20workflow%20A)
 
 	* BuyOne_Transcribing A - Create and manage segments (MAIN).lua
 	* BuyOne_Transcribing A - Format converter.lua
