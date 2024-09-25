@@ -206,16 +206,17 @@
 	* BuyOne_REAPER Profile terminal (autosave all) (guide inside).lua
 	* BuyOne_REAPER Profile terminal (guide inside).lua
 
-	#### [_BuyOne_Transcribing workflow_](https://github.com/Buy-One/REAPER-scripts/tree/main/Misc/BuyOne_Transcribing%20workflow)
+	#### [_BuyOne_Transcribing A workflow_](https://github.com/Buy-One/REAPER-scripts/tree/main/Misc/BuyOne_Transcribing%20workflow%20A)
 
-	* BuyOne_Transcribing - Create and manage segments (MAIN).lua
-	* BuyOne_Transcribing - Format converter.lua
-	* BuyOne_Transcribing - Generate Transcribing toolbar ReaperMenu file.lua
-	* BuyOne_Transcribing - Go to segment marker.lua
-	* BuyOne_Transcribing - Import SRT or VTT file as markers and SWS track Notes.lua
-	* BuyOne_Transcribing - Prepare transcript for rendering.lua
-	* BuyOne_Transcribing - Real time preview.lua
-	* BuyOne_Transcribing - Select Notes track based on marker at edit cursor.lua
+	* BuyOne_Transcribing A - Create and manage segments (MAIN).lua
+	* BuyOne_Transcribing A - Format converter.lua
+	* BuyOne_Transcribing A - Generate Transcribing toolbar ReaperMenu file.lua
+	* BuyOne_Transcribing A - Go to segment marker.lua
+	* BuyOne_Transcribing A - Import SRT or VTT file as markers and SWS track Notes.lua
+	* BuyOne_Transcribing A - Offset position of markers in time selection by specified amount.lua
+	* BuyOne_Transcribing A - Prepare transcript for rendering.lua
+	* BuyOne_Transcribing A - Real time preview.lua
+	* BuyOne_Transcribing A - Select Notes track based on marker at edit cursor.lua
 
 	#### [_BuyOne_Variable speed scrolling_](https://github.com/Buy-One/REAPER-scripts/tree/main/Misc/BuyOne_Variable%20speed%20scrolling)
 
