@@ -1,4 +1,4 @@
-## 208 (not counting individual scripts of META packages)
+## 209 (not counting individual scripts of META packages)
 
 
 ### [Automation items](https://github.com/Buy-One/REAPER-scripts/tree/main/Automation%20items)
@@ -276,6 +276,7 @@
 
 ### [Takes](https://github.com/Buy-One/REAPER-scripts/tree/main/Takes)
 
+* BuyOne_Alternative take ranking scales.lua
 * BuyOne_Randomize active take in items (settings inside).lua
 * BuyOne_Reverse order of all takes in items.lua
 
