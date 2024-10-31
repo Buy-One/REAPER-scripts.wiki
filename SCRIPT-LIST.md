@@ -1,4 +1,4 @@
-## 209 (not counting individual scripts of META packages)
+## 210 (not counting individual scripts of META packages)
 
 
 ### [Automation items](https://github.com/Buy-One/REAPER-scripts/tree/main/Automation%20items)
@@ -217,6 +217,7 @@
 	* BuyOne_Transcribing A - Offset position of markers in time selection by specified amount.lua
 	* BuyOne_Transcribing A - Prepare transcript for rendering.lua
 	* BuyOne_Transcribing A - Real time preview.lua
+	* BuyOne_Transcribing A - Search the transcript.lua
 	* BuyOne_Transcribing A - Select Notes track based on marker at edit cursor.lua
 
 	#### [_BuyOne_Transcribing workflow B_](https://github.com/Buy-One/REAPER-scripts/tree/main/Misc/BuyOne_Transcribing%20workflow%20B)
