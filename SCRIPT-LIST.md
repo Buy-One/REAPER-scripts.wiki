@@ -217,7 +217,7 @@
 	* BuyOne_Transcribing A - Offset position of markers in time selection by specified amount.lua
 	* BuyOne_Transcribing A - Prepare transcript for rendering.lua
 	* BuyOne_Transcribing A - Real time preview.lua
-	* BuyOne_Transcribing A - Search the transcript.lua
+	* BuyOne_Transcribing A - Search or replace text in the transcript.lua
 	* BuyOne_Transcribing A - Select Notes track based on marker at edit cursor.lua
 
 	#### [_BuyOne_Transcribing workflow B_](https://github.com/Buy-One/REAPER-scripts/tree/main/Misc/BuyOne_Transcribing%20workflow%20B)
