@@ -1,4 +1,4 @@
-## 210 (not counting individual scripts of META packages)
+## 211 (not counting individual scripts of META packages)
 
 
 ### [Automation items](https://github.com/Buy-One/REAPER-scripts/tree/main/Automation%20items)
@@ -229,6 +229,7 @@
 	* BuyOne_Transcribing B - Offset position of regions in time selection by specified amount.lua
 	* BuyOne_Transcribing B - Prepare transcript for rendering.lua
 	* BuyOne_Transcribing B - Real time preview.lua
+	* BuyOne_Transcribing B - Replace text in the transcript.lua
 	* BuyOne_Transcribing B - Scroll Region-Marker Manager to target entry.lua
 
 	#### [_BuyOne_Variable speed scrolling_](https://github.com/Buy-One/REAPER-scripts/tree/main/Misc/BuyOne_Variable%20speed%20scrolling)
