@@ -1,4 +1,4 @@
-## 211 (not counting individual scripts of META packages)
+## 216 (not counting individual scripts of META packages)
 
 
 ### [Automation items](https://github.com/Buy-One/REAPER-scripts/tree/main/Automation%20items)
@@ -62,6 +62,13 @@
 	* BuyOne_Dedicated FX presets forward switcher (FX ID dependent) (guide inside).lua
 	* BuyOne_Dedicated FX presets forward switcher (TAG dependent) (guide inside).lua
 	* BuyOne_Extract focused FX preset count, list, active preset number and name.lua
+
+	#### [_BuyOne_Input FX chain_](https://github.com/Buy-One/REAPER-scripts/tree/main/FX/BuyOne_Input%20FX%20chain)
+	* BuyOne_Apply FX chain preset to input FX chain in selected tracks.lua
+	* BuyOne_Insert multiple new tracks with default input FX chain + PM.lua
+	* BuyOne_Insert multiple new tracks with default input FX chain.lua
+	* BuyOne_Insert single new track with default input FX chain + PM.lua
+	* BuyOne_Insert single new track with default input FX chain.lua
 		
 	#### [_BuyOne_Lock FX and FX chains_](https://github.com/Buy-One/REAPER-scripts/tree/main/FX/BuyOne_Lock%20FX%20and%20FX%20chains)
 
