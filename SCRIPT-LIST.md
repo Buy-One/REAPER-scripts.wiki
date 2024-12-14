@@ -119,6 +119,11 @@
 
 ***
 
+### [Media Explorer](https://github.com/Buy-One/REAPER-scripts/tree/main/Media%20Explorer)
+* BuyOne_Move selection start;end in Media Explorer player by X ms_META.lua (7 scripts)
+
+***
+
 ### [MIDI](https://github.com/Buy-One/REAPER-scripts/tree/main/MIDI)
 
 * BuyOne_Convert selected notes to dotted (settings inside).lua
