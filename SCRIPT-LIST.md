@@ -47,7 +47,7 @@
 * BuyOne_Shift RS5k instrument note map on track by semitones.lua
 * BuyOne_Shift RS5k instrument note map on track by white keys.lua
 * BuyOne_Temporary FX presets.lua
-* BuyOne_Toggle (Un)Bypass input FX for selected tracks.lua
+* BuyOne_Toggle (Un)Bypass input FX for selected tracks_META.lua (27)
 * BuyOne_Toggle bypass;offline state of all FX in a focused;selected item;take + visual indication (guide inside).lua
 * BuyOne_Update FX chain at object selection when one FX window at a time enabled.lua
 * BuyOne_(Un)Tag FX with (in)active envelopes (settings inside).lua
