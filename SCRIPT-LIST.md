@@ -1,4 +1,4 @@
-## 218 (not counting individual scripts of META packages)
+## 217 (not counting individual scripts of META packages)
 
 
 ### [Automation items](https://github.com/Buy-One/REAPER-scripts/tree/main/Automation%20items)
@@ -299,12 +299,6 @@
 ### [Time selection](https://github.com/Buy-One/REAPER-scripts/tree/main/Time%20selection)
 
 * BuyOne_Create time selection between two marked points from the closest to cursor on the left (guide inside).lua
-
-***
-
-### [Ttrack lanes](https://github.com/Buy-One/REAPER-scripts/tree/main/Track%20lanes)
-
-* BuyOne_Select item in a fixed lane and set the lane playing when comping is disabled.lua
 
 ***
 
