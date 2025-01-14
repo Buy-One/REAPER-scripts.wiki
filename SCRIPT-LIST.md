@@ -1,4 +1,4 @@
-## 218 (not counting individual scripts of META packages)
+## 219 (not counting individual scripts of META packages)
 
 
 ### [Automation items](https://github.com/Buy-One/REAPER-scripts/tree/main/Automation%20items)
@@ -22,6 +22,7 @@
 
 * BuyOne_(Un)Collapse envelope lanes_META.lua (18)
 * BuyOne_Move selected FX envelope in track to top_bottom_upwards_downwards_META.lua (6)
+* BuyOne_Select newly opened envelope.lua
 * BuyOne_Select points of envelope segment under mouse cursor.lua
 * BuyOne_Select take Mute envelope.lua
 * BuyOne_Select take Pan envelope.lua
