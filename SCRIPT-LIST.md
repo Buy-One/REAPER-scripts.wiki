@@ -1,4 +1,4 @@
-## 219 (not counting individual scripts of META packages)
+## 220 (not counting individual scripts of META packages)
 
 
 ### [Automation items](https://github.com/Buy-One/REAPER-scripts/tree/main/Automation%20items)
@@ -28,6 +28,7 @@
 * BuyOne_Select take Pan envelope.lua
 * BuyOne_Select take Pitch envelope.lua
 * BuyOne_Select take Volume envelope.lua
+* BuyOne_Set newly opened envelope lane height (for use in custom action).lua
 * BuyOne_Toggle visibility of non-selected envelopes.lua
 
 ***
