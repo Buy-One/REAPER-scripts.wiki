@@ -314,7 +314,7 @@
 * BuyOne_Apply MCP layout to selected tracks.lua
 * BuyOne_Apply TCP layout to selected tracks.lua
 * BuyOne_Apply folder parent track color to all child tracks.lua
-* BuyOne_Apply next;previous TCP;MCP layout to selected tracks_META.lua (4)
+* BuyOne_Apply next;previous TCP;MCP layout to tracks_META.lua (4)
 * BuyOne_Automatically increase height of selected tracks, decrease others'.lua
 * BuyOne_Create bus track for selected tracks.lua
 * BuyOne_Insert multiple new tracks automatically sending them to tracks specified in the settings.lua
