@@ -1,4 +1,4 @@
-## 224 (not counting individual scripts of META packages)
+## 225 (not counting individual scripts of META packages)
 
 
 ### [Automation items](https://github.com/Buy-One/REAPER-scripts/tree/main/Automation%20items)
@@ -173,6 +173,7 @@
 * BuyOne_Apply next;previous EnvCP;Transport layout_META.lua (4)
 * BuyOne_Check length of custom action(s).lua
 * BuyOne_Convert a series of digits to note sequence.lua
+* BuyOne_Custom action step-through previewer.lua
 * BuyOne_Cycle switch last focused toolbar to next or previous.lua
 * BuyOne_Duplicate selected tracks, media or automation items with input box.lua
 * BuyOne_Dynamic ReaperMenu (guide inside).lua
