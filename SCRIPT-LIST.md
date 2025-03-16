@@ -1,4 +1,4 @@
-## 225 (not counting individual scripts of META packages)
+## 226 (not counting individual scripts of META packages)
 
 
 ### [Automation items](https://github.com/Buy-One/REAPER-scripts/tree/main/Automation%20items)
@@ -123,6 +123,7 @@
 
 ### [Media Explorer](https://github.com/Buy-One/REAPER-scripts/tree/main/Media%20Explorer)
 * BuyOne_Move selection start;end in Media Explorer player by X ms_META.lua (7)
+* BuyOne_Store-Open last previewed file directory in the Media Explorer.lua
 
 ***
 
