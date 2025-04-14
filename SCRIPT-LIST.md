@@ -136,6 +136,7 @@
 * BuyOne_Convert selected notes to dotted (settings inside).lua
 * BuyOne_Copy or Move all notes and-or other MIDI events to specified MIDI channels.lua
 * BuyOne_Copy or Move selected notes and-or other MIDI events in visible lanes to specified MIDI channels.lua
+* BuyOne_Exclusively select note under mouse cursor.lua
 * BuyOne_Insert note at constant velocity depending on dummy toggle scripts.lua
 * BuyOne_Insert note at constant velocity set via a dialogue (guide inside).lua
 * BuyOne_Insert or edit MIDI event at edit cursor (see settings).lua
