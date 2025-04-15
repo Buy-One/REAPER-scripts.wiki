@@ -230,7 +230,7 @@
 	* BuyOne_REAPER Profile terminal (autosave all) (guide inside).lua
 	* BuyOne_REAPER Profile terminal (guide inside).lua
 
-	####[_BuyOne_Set toggle state depending on selected item;track state_](https://github.com/Buy-One/REAPER-scripts/tree/main/Misc/BuyOne_Set%20toggle%20state%20depending%20on%20selected%20item%3Btrack%20state)
+	#### [_BuyOne_Set toggle state depending on selected item;track state_](https://github.com/Buy-One/REAPER-scripts/tree/main/Misc/BuyOne_Set%20toggle%20state%20depending%20on%20selected%20item%3Btrack%20state)
 
 	* BuyOne_Set toggle state depending on selected item lock state.lua
 	* BuyOne_Set toggle state depending on selected item mute state.lua
