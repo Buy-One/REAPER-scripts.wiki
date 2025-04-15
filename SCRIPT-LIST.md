@@ -1,4 +1,4 @@
-## 231 (not counting individual scripts of META packages)
+## 235 (not counting individual scripts of META packages)
 
 
 ### [Automation items](https://github.com/Buy-One/REAPER-scripts/tree/main/Automation%20items)
@@ -229,6 +229,13 @@
 
 	* BuyOne_REAPER Profile terminal (autosave all) (guide inside).lua
 	* BuyOne_REAPER Profile terminal (guide inside).lua
+
+	####[_BuyOne_Set toggle state depending on selected item;track state_](https://github.com/Buy-One/REAPER-scripts/tree/main/Misc/BuyOne_Set%20toggle%20state%20depending%20on%20selected%20item%3Btrack%20state)
+
+	* BuyOne_Set toggle state depending on selected item lock state.lua
+	* BuyOne_Set toggle state depending on selected item mute state.lua
+	* BuyOne_Set toggle state depending on selected track controls lock state.lua
+	* BuyOne_Set toggle state depending on selected track height lock state.lua
 
 	#### [_BuyOne_Transcribing workflow A_](https://github.com/Buy-One/REAPER-scripts/tree/main/Misc/BuyOne_Transcribing%20workflow%20A)
 
