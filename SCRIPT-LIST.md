@@ -1,4 +1,4 @@
-## 235 (not counting individual scripts of META packages)
+## 236 (not counting individual scripts of META packages)
 
 
 ### [Automation items](https://github.com/Buy-One/REAPER-scripts/tree/main/Automation%20items)
@@ -196,6 +196,7 @@
 * BuyOne_Select source object of a focused FX chain or FX window.lua
 * BuyOne_Select track of the currently focused track FX window.lua
 * BuyOne_Toggle minimize floating windows.lua
+* BuyOne_Trigger action by audio signal or silence.lua
 * BuyOne_Useless calculator.lua
 * 'Set default mouse modifier...' actions in Lua format (relevant for REAPER 7).zip
 * 'Set mouse modifiers ...' script toggle state restorer.lua
