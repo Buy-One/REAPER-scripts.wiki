@@ -1,4 +1,4 @@
-## 236 (not counting individual scripts of META packages)
+## 237 (not counting individual scripts of META packages)
 
 
 ### [Automation items](https://github.com/Buy-One/REAPER-scripts/tree/main/Automation%20items)
@@ -287,6 +287,7 @@
 * BuyOne_Open project templates in new tab.lua
 * BuyOne_Open recent projects in new tab (settings inside).lua
 * BuyOne_Project list menu.lua
+* BuyOne_Remove invalid project references from 'Recent projects' menu.lua
 * BuyOne_Set project length limit to mouse or edit cursor.lua
 * BuyOne_Store last audio buffer size in project file and display warning if changed between sessions.lua
 * BuyOne_Zoom in to project (to be used inside a custom action).lua
