@@ -1,4 +1,4 @@
-## 237 (not counting individual scripts of META packages)
+## 239 (not counting individual scripts of META packages)
 
 
 ### [Automation items](https://github.com/Buy-One/REAPER-scripts/tree/main/Automation%20items)
@@ -96,6 +96,8 @@
 * BuyOne_Split selected MIDI item at every note or chord.lua
 * BuyOne_Split selected items creating loopable parts.lua
 * BuyOne_Swap 2 items (select both).lua
+* BuyOne_Trim left edge of item to edit cursor (changing fade-in length).lua
+* BuyOne_Trim right edge of item to edit cursor (changing fade-out length).lua
 
 ***
 
