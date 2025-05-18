@@ -1,4 +1,4 @@
-## 239 (not counting individual scripts of META packages)
+## 240 (not counting individual scripts of META packages)
 
 
 ### [Automation items](https://github.com/Buy-One/REAPER-scripts/tree/main/Automation%20items)
@@ -37,6 +37,9 @@
 
 ### [FX](https://github.com/Buy-One/REAPER-scripts/tree/main/FX)
 
+* BuyOne_(Un)Tag FX with (in)active envelopes (settings inside).lua
+* BuyOne_(Un)Tag FX with (in)active parameter modulation (sett. inside).lua
+* BuyOne_Crop sample to selection in focused RS5k instance.lua
 * BuyOne_FX presets menu (guide inside).lua
 * BuyOne_Generate .reabank file from FX preset list.lua
 * BuyOne_Insert selected FX or FX chain presets in OR copy focused FX to selected objects.lua
@@ -54,8 +57,6 @@
 * BuyOne_Toggle (Un)Bypass input FX for selected tracks_META.lua (27)
 * BuyOne_Toggle bypass;offline state of all FX in a focused;selected item;take + visual indication (guide inside).lua
 * BuyOne_Update FX chain at object selection when one FX window at a time enabled.lua
-* BuyOne_(Un)Tag FX with (in)active envelopes (settings inside).lua
-* BuyOne_(Un)Tag FX with (in)active parameter modulation (sett. inside).lua
 
 	#### [_BuyOne_FX preset navigation_](https://github.com/Buy-One/REAPER-scripts/tree/main/FX/BuyOne_FX%20preset%20navigation)
 
