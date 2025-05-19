@@ -143,6 +143,10 @@
 * BuyOne_Insert note at constant velocity depending on dummy toggle scripts.lua
 * BuyOne_Insert note at constant velocity set via a dialogue (guide inside).lua
 * BuyOne_Insert or edit MIDI event at edit cursor (see settings).lua
+* BuyOne_Move edit cursor to next selected note end.lua
+* BuyOne_Move edit cursor to next selected note start.lua
+* BuyOne_Move edit cursor to previous selected note end.lua
+* BuyOne_Move edit cursor to previous selected note start.lua
 * BuyOne_Move selected notes to a new MIDI item.lua
 * BuyOne_Paste notes at edit cursor obeying pitch cursor position.lua
 * BuyOne_Switch to next;previous active CC envelope_META.lua (2)
