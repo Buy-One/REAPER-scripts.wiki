@@ -1,4 +1,4 @@
-## 246 (not counting individual scripts of META packages) ([download all](https://github.com/Buy-One/REAPER-scripts/archive/refs/heads/main.zip))
+## 247 (not counting individual scripts of META packages) ([download all](https://github.com/Buy-One/REAPER-scripts/archive/refs/heads/main.zip))
 
 
 ### [Automation items](https://github.com/Buy-One/REAPER-scripts/tree/main/Automation%20items)
@@ -286,6 +286,7 @@
 
 ### [Project properties](https://github.com/Buy-One/REAPER-scripts/tree/main/Project%20properties)
 
+* BuyOne_Change and store Ruler time unit.lua
 * BuyOne_Close tab or quit REAPER without Save prompt (see settings).lua
 * BuyOne_Color ruler depending on play-record mode.lua
 * BuyOne_Color ruler if tracks are record armed.lua
