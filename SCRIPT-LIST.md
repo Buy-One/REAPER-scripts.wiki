@@ -1,4 +1,4 @@
-## 248 (not counting individual scripts of META packages) ([download all](https://github.com/Buy-One/REAPER-scripts/archive/refs/heads/main.zip))
+## 249 (not counting individual scripts of META packages) ([download all](https://github.com/Buy-One/REAPER-scripts/archive/refs/heads/main.zip))
 
 
 ### [Automation items](https://github.com/Buy-One/REAPER-scripts/tree/main/Automation%20items)
@@ -194,6 +194,7 @@
 * BuyOne_Dynamic ReaperMenu (guide inside).lua
 * BuyOne_Extract and apply object color.lua
 * BuyOne_Extract download links (not for REAPER).lua
+* BuyOne_Keep Mixer behind other windows.lua
 * BuyOne_Lua syntax highlighter for forum posts.lua
 * BuyOne_Multi-action based on mouse cursor position in Arrange.lua
 * BuyOne_Multi-action based on mouse cursor position relative to track or item.lua
