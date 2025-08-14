@@ -1,4 +1,4 @@
-## 250 (not counting individual scripts of META packages) ([download all](https://github.com/Buy-One/REAPER-scripts/archive/refs/heads/main.zip))
+## 252 (not counting individual scripts of META packages) ([download all](https://github.com/Buy-One/REAPER-scripts/archive/refs/heads/main.zip))
 
 
 ### [Automation items](https://github.com/Buy-One/REAPER-scripts/tree/main/Automation%20items)
@@ -186,7 +186,9 @@
 
 * BuyOne_Adjust track, item, envelope points, FX parameters with mousewheel.lua
 * BuyOne_Apply next;previous EnvCP;Transport layout_META.lua (4)
+* BuyOne_Center Arrange view around loop points.lua
 * BuyOne_Center Arrange view around the edit cursor.lua
+* BuyOne_Center Arrange view around time selection.lua
 * BuyOne_Check length of custom action(s).lua
 * BuyOne_Convert a series of digits to note sequence.lua
 * BuyOne_Custom action step-through previewer.lua
