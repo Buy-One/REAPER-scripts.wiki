@@ -1,4 +1,4 @@
-## 252 (not counting individual scripts of META packages) ([download all](https://github.com/Buy-One/REAPER-scripts/archive/refs/heads/main.zip))
+## 253 (not counting individual scripts of META packages) ([download all](https://github.com/Buy-One/REAPER-scripts/archive/refs/heads/main.zip))
 
 
 ### [Automation items](https://github.com/Buy-One/REAPER-scripts/tree/main/Automation%20items)
@@ -109,6 +109,7 @@
 * BuyOne_Copy or move selected items source media to the specified directory.lua
 * BuyOne_Fade presets.lua
 * BuyOne_Open item properties dialogue, focus on property X_META.lua (23)
+* BuyOne_Toggle mute of take under mouse or active takes in selected items.lua
 
 ***
 
