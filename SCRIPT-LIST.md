@@ -39,7 +39,7 @@
 
 * BuyOne_(Un)Tag FX with (in)active envelopes (settings inside).lua
 * BuyOne_(Un)Tag FX with (in)active parameter modulation (sett. inside).lua
-* BuyOne_Crop sample to selection in RS5k instances on selected objects.lua
+* BuyOne_Crop sample to selection in RS5k instances.lua
 * BuyOne_Crop sample to selection in focused RS5k instance.lua
 * BuyOne_FX presets menu (guide inside).lua
 * BuyOne_Generate .reabank file from FX preset list.lua
