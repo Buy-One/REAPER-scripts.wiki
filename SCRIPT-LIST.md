@@ -240,7 +240,7 @@
 	* BuyOne_Exclusive dummy toggle startup script.lua
 	* BuyOne_Exclusive dummy toggles_META.lua (10)
 
-	#### [_[BuyOne_Multi-line caption aide_](https://github.com/Buy-One/REAPER-scripts/tree/main/Misc/BuyOne_Multi-line%20caption%20aide)
+	#### [_BuyOne_Multi-line caption aide_](https://github.com/Buy-One/REAPER-scripts/tree/main/Misc/BuyOne_Multi-line%20caption%20aide)
 	* BuyOne_Multi-line caption aide (for use with Video processor).lua
 	* BuyOne_Multi-line caption editor (for use with Video processor).lua
 
