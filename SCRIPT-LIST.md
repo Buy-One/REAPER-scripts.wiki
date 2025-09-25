@@ -1,4 +1,4 @@
-## 253 (not counting individual scripts of META packages) ([download all](https://github.com/Buy-One/REAPER-scripts/archive/refs/heads/main.zip))
+## 255 (not counting individual scripts of META packages) ([download all](https://github.com/Buy-One/REAPER-scripts/archive/refs/heads/main.zip))
 
 
 ### [Automation items](https://github.com/Buy-One/REAPER-scripts/tree/main/Automation%20items)
@@ -239,6 +239,10 @@
 	* BuyOne_Exclusive dummy toggle - spawn new script.lua
 	* BuyOne_Exclusive dummy toggle startup script.lua
 	* BuyOne_Exclusive dummy toggles_META.lua (10)
+
+	#### [_[BuyOne_Multi-line caption aide](https://github.com/Buy-One/REAPER-scripts/tree/main/Misc/BuyOne_Multi-line%20caption%20aide)_](https://github.com/Buy-One/REAPER-scripts/tree/main/Misc/BuyOne_Multi-line%20caption%20aide)
+	* BuyOne_Multi-line caption aide (for use with Video processor).lua
+	* BuyOne_Multi-line caption editor (for use with Video processor).lua
 
 	#### [_BuyOne_REAPER Profile terminal_](https://github.com/Buy-One/REAPER-scripts/tree/main/Misc/BuyOne_REAPER%20Profile%20terminal)
 
