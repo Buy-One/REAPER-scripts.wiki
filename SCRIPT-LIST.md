@@ -1,4 +1,4 @@
-## 255 (not counting individual scripts of META packages) ([download all](https://github.com/Buy-One/REAPER-scripts/archive/refs/heads/main.zip))
+## 258 (not counting individual scripts of META packages) ([download all](https://github.com/Buy-One/REAPER-scripts/archive/refs/heads/main.zip))
 
 
 ### [Automation items](https://github.com/Buy-One/REAPER-scripts/tree/main/Automation%20items)
@@ -331,6 +331,9 @@
 ### [Takes](https://github.com/Buy-One/REAPER-scripts/tree/main/Takes)
 
 * BuyOne_Alternative take ranking scales.lua
+* BuyOne_Move active take down within selected items.lua
+* BuyOne_Move active take up within selected items.lua
+* BuyOne_Move active take up-down within selected items - FINITE_MOVEMENT setting.lua
 * BuyOne_Randomize active take in items (settings inside).lua
 * BuyOne_Reverse order of all takes in items.lua
 
