@@ -109,7 +109,6 @@
 * BuyOne_Copy or move selected items source media to the specified directory.lua
 * BuyOne_Fade presets.lua
 * BuyOne_Open item properties dialogue, focus on property X_META.lua (23)
-* BuyOne_Toggle mute of take under mouse or active takes in selected items.lua
 
 ***
 
@@ -336,6 +335,7 @@
 * BuyOne_Move active take up-down within selected items - FINITE_MOVEMENT setting.lua
 * BuyOne_Randomize active take in items (settings inside).lua
 * BuyOne_Reverse order of all takes in items.lua
+* BuyOne_Toggle mute of take under mouse or active takes in selected items.lua
 
 ***
 
