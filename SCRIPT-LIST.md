@@ -1,4 +1,4 @@
-## 262 (not counting individual scripts of META packages) ([download all](https://github.com/Buy-One/REAPER-scripts/archive/refs/heads/main.zip))
+## 264 (not counting individual scripts of META packages) ([download all](https://github.com/Buy-One/REAPER-scripts/archive/refs/heads/main.zip))
 
 
 ### [Automation items](https://github.com/Buy-One/REAPER-scripts/tree/main/Automation%20items)
@@ -23,6 +23,8 @@
 ### [Envelopes](https://github.com/Buy-One/REAPER-scripts/tree/main/Envelopes)
 
 * BuyOne_(Un)Collapse envelope lanes_META.lua (18)
+* BuyOne_Display a single envelope at a time cycling backwards.lua
+* BuyOne_Display a single envelope at a time cycling forward.lua
 * BuyOne_Exclusive envelopes visibility menu.lua
 * BuyOne_Move selected FX envelope in track to top_bottom_upwards_downwards_META.lua (6)
 * BuyOne_Select newly opened envelope (for use in custom action).lua
