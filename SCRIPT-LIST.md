@@ -1,4 +1,4 @@
-## 265 (not counting individual scripts of META packages) ([download all](https://github.com/Buy-One/REAPER-scripts/archive/refs/heads/main.zip))
+## 266 (not counting individual scripts of META packages) ([download all](https://github.com/Buy-One/REAPER-scripts/archive/refs/heads/main.zip))
 
 
 ### [Automation items](https://github.com/Buy-One/REAPER-scripts/tree/main/Automation%20items)
@@ -212,6 +212,7 @@
 * BuyOne_Scroll horizontally and;or move loop and;or time selection by user defined interval.lua
 * BuyOne_Select source object of a focused FX chain or FX window.lua
 * BuyOne_Select track of the currently focused track FX window.lua
+* BuyOne_Toggle Action list window visibility.lua
 * BuyOne_Toggle minimize floating windows.lua
 * BuyOne_Trigger action by audio signal or silence.lua
 * BuyOne_Useless calculator.lua
