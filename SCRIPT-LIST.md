@@ -1,4 +1,4 @@
-## 266 (not counting individual scripts of META packages) ([download all](https://github.com/Buy-One/REAPER-scripts/archive/refs/heads/main.zip))
+## 267 (not counting individual scripts of META packages) ([download all](https://github.com/Buy-One/REAPER-scripts/archive/refs/heads/main.zip))
 
 
 ### [Automation items](https://github.com/Buy-One/REAPER-scripts/tree/main/Automation%20items)
@@ -135,6 +135,7 @@
 ### [Media Explorer](https://github.com/Buy-One/REAPER-scripts/tree/main/Media%20Explorer)
 * BuyOne_Jump to the directory of the file being previewed in the Media Explorer.lua
 * BuyOne_Move selection start;end in Media Explorer player by X ms_META.lua (7)
+* BuyOne_Open Media Explorer and-or focus its Search field.lua
 * BuyOne_Store-Open last previewed file directory in the Media Explorer.lua
 
 ***
