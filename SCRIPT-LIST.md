@@ -1,4 +1,4 @@
-## 268 (not counting individual scripts of META packages) ([download all](https://github.com/Buy-One/REAPER-scripts/archive/refs/heads/main.zip))
+## 269 (not counting individual scripts of META packages) ([download all](https://github.com/Buy-One/REAPER-scripts/archive/refs/heads/main.zip))
 
 
 ### [Automation items](https://github.com/Buy-One/REAPER-scripts/tree/main/Automation%20items)
@@ -111,6 +111,7 @@
 
 * BuyOne_Apply fade-in, fade-out and crossfade to selected items.lua
 * BuyOne_Copy or move selected items source media to the specified directory.lua
+* BuyOne_Item channel manager.lua
 * BuyOne_Fade presets.lua
 * BuyOne_Open item properties dialogue, focus on property X_META.lua (23)
 
