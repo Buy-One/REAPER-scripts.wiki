@@ -1,4 +1,4 @@
-## 269 (not counting individual scripts of META packages) ([download all](https://github.com/Buy-One/REAPER-scripts/archive/refs/heads/main.zip))
+## 272 (not counting individual scripts of META packages) ([download all](https://github.com/Buy-One/REAPER-scripts/archive/refs/heads/main.zip))
 
 
 ### [Automation items](https://github.com/Buy-One/REAPER-scripts/tree/main/Automation%20items)
@@ -317,6 +317,11 @@
 * BuyOne_Set project length limit to mouse or edit cursor.lua
 * BuyOne_Store last audio buffer size in project file and display warning if changed between sessions.lua
 * BuyOne_Zoom in to project (to be used inside a custom action).lua
+
+	#### [_BuyOne_Project image files_](https://github.com/Buy-One/REAPER-scripts/tree/main/Project%20properties/BuyOne_Project%20image%20files)
+	* BuyOne_Project image files - copy to project directory.lua
+	* BuyOne_Project image files - move to project directory.lua
+	* BuyOne_Project image files - remove unused from project directory.lua
 
 ***
 
