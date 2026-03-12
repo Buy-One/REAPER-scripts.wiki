@@ -1,4 +1,4 @@
-## 272 (not counting individual scripts of META packages) ([download all](https://github.com/Buy-One/REAPER-scripts/archive/refs/heads/main.zip))
+## 273 (not counting individual scripts of META packages) ([download all](https://github.com/Buy-One/REAPER-scripts/archive/refs/heads/main.zip))
 
 
 ### [Automation items](https://github.com/Buy-One/REAPER-scripts/tree/main/Automation%20items)
@@ -389,5 +389,6 @@
 * BuyOne_Set sends;receives in selected tracks to the next mode (relative to the current).lua
 * BuyOne_Set sends;receives in selected tracks to the same mode and cycle through the modes.lua
 * BuyOne_Track embedded notes displayed as a tooltip.lua
+* BuyOne_Track naming tool.lua
 * BuyOne_Track visibility menu.lua
 
