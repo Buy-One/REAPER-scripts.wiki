@@ -1,4 +1,4 @@
-## 286 (not counting individual scripts of META packages) ([download all](https://github.com/Buy-One/REAPER-scripts/archive/refs/heads/main.zip))
+## 287 (not counting individual scripts of META packages) ([download all](https://github.com/Buy-One/REAPER-scripts/archive/refs/heads/main.zip))
 
 
 ### [Automation items](https://github.com/Buy-One/REAPER-scripts/tree/main/Automation%20items)
@@ -318,6 +318,7 @@
 
 ### [Project properties](https://github.com/Buy-One/REAPER-scripts/tree/main/Project%20properties)
 
+* BuyOne_Adjust Ruler height or toggle collapse.lua
 * BuyOne_Change and store Ruler time unit.lua
 * BuyOne_Close tab or quit REAPER without Save prompt (see settings).lua
 * BuyOne_Color ruler depending on play-record mode.lua
