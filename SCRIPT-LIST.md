@@ -138,7 +138,7 @@
 	* BuyOne_Cycle visible Ruler lanes up or down_META.lua (2)
 	* BuyOne_Deselect all markers or regions on the lanes of visible selected regions or markers_META.lua (2)
 	* BuyOne_Hide and deselect selected markers, regions.lua
-	* BuyOne_Insert marker or region on a new lane_META.lua (4)
+	* BuyOne_Insert marker or region on a new lane_META.lua (8)
 	* BuyOne_Insert marker or region on the lane of the first visible selected marker and-or region_META.lua (6)
 	* BuyOne_Move lanes of selected markers, regions up or down one visible lane_META.lua (2)
 	* BuyOne_Move visible selected markers and regions to a new lane_META.lua (2)
