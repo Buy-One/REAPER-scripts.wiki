@@ -1,4 +1,4 @@
-## 288 (not counting individual scripts of META packages) ([download all](https://github.com/Buy-One/REAPER-scripts/archive/refs/heads/main.zip))
+## 289 (not counting individual scripts of META packages) ([download all](https://github.com/Buy-One/REAPER-scripts/archive/refs/heads/main.zip))
 
 
 ### [Automation items](https://github.com/Buy-One/REAPER-scripts/tree/main/Automation%20items)
@@ -228,6 +228,7 @@
 * BuyOne_Multi-layer menu.lua
 * BuyOne_Musical division length prompter.lua
 * BuyOne_Prevent Arrange view going past markers with key words.lua
+* BuyOne_Run custom actions and scripts from external .ReaperKeyMap file.lua
 * BuyOne_Scroll horizontally and;or move loop and;or time selection by user defined interval.lua
 * BuyOne_Select source object of a focused FX chain or FX window.lua
 * BuyOne_Select track of the currently focused track FX window.lua
