@@ -142,7 +142,7 @@
 	* BuyOne_Insert marker or region on the lane of the first visible selected marker and-or region_META.lua (6)
 	* BuyOne_Move lanes of selected markers, regions up or down one visible lane_META.lua (2)
 	* BuyOne_Move visible selected markers and regions to a new lane_META.lua (2)
-	* BuyOne_Save or recall Ruler lanes visibility sets_META.lua  (13)
+	* BuyOne_Save, recall or hide Ruler lanes visibility sets_META.lua (25)
 	* BuyOne_Set loop points, time selection between first and last visible selected marker or region_META.lua (2)
 	* BuyOne_Show next or previous non-empty ruler lane, hide others_META.lua (2)
 	* BuyOne_Sort visible Ruler lanes by the earliest visible marker, region_META.lua (2)
