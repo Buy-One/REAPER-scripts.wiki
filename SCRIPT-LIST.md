@@ -155,6 +155,7 @@
 * BuyOne_Move selection start;end in Media Explorer player by X ms_META.lua (7)
 * BuyOne_Open Media Explorer and-or focus its Search field.lua
 * BuyOne_Store-Open last previewed file directory in the Media Explorer.lua
+* Media Explorer project transport sync.zip
 
 ***
 
