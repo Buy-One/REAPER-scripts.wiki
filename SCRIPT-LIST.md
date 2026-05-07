@@ -1,4 +1,4 @@
-## 291 (not counting individual scripts of META packages) ([download all](https://github.com/Buy-One/REAPER-scripts/archive/refs/heads/main.zip))
+## 292 (not counting individual scripts of META packages) ([download all](https://github.com/Buy-One/REAPER-scripts/archive/refs/heads/main.zip))
 
 
 ### [Automation items](https://github.com/Buy-One/REAPER-scripts/tree/main/Automation%20items)
@@ -35,6 +35,7 @@
 * BuyOne_Select take Volume envelope.lua
 * BuyOne_Set newly opened envelope lane height (for use in custom action).lua
 * BuyOne_Toggle visibility of non-selected envelopes.lua
+* BuyOne_Toggle zoom of visible envelopes in the first selected track to available Arrange height.lua
 
 ***
 
