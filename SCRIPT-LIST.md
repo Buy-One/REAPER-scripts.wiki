@@ -1,4 +1,4 @@
-## 294 (not counting individual scripts of META packages) ([download all](https://github.com/Buy-One/REAPER-scripts/archive/refs/heads/main.zip))
+## 296 (not counting individual scripts of META packages) ([download all](https://github.com/Buy-One/REAPER-scripts/archive/refs/heads/main.zip))
 
 
 ### [Automation items](https://github.com/Buy-One/REAPER-scripts/tree/main/Automation%20items)
@@ -406,6 +406,8 @@
 * BuyOne_Scroll to or exclusively show track(s) by name or index.lua
 * BuyOne_Select MCP layout and insert new tracks.lua
 * BuyOne_Select TCP layout and insert new tracks.lua
+* BuyOne_Select tracks to the bottom of the Arrange.lua
+* BuyOne_Select tracks to the top of the Arrange.lua
 * BuyOne_Select tracks to the end of tracklist in TCP (Ctrl+Shift+End).lua
 * BuyOne_Select tracks to the start of tracklist in TCP (Ctrl+Shift+Home).lua
 * BuyOne_Select tracks with Razor edit areas (emulation of PT Link track and edit selection).lua
