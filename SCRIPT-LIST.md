@@ -1,4 +1,4 @@
-## 297 (not counting individual scripts of META packages) ([download all](https://github.com/Buy-One/REAPER-scripts/archive/refs/heads/main.zip))
+## 299 (not counting individual scripts of META packages) ([download all](https://github.com/Buy-One/REAPER-scripts/archive/refs/heads/main.zip))
 
 
 ### [Automation items](https://github.com/Buy-One/REAPER-scripts/tree/main/Automation%20items)
@@ -97,6 +97,8 @@
 * BuyOne_Explode multichannel MIDI to new one-channel items obeying keyboard note order.lua
 * BuyOne_Move, select, im-, explode, crop overlapping items in lanes_META.lua (13)
 * BuyOne_Move items from one track to many or from many to one.lua
+* BuyOne_Move selected items down one track or fixed lane.lua
+* BuyOne_Move selected items up one track or fixed lane.lua
 * BuyOne_Propagate items in current region to other regions by name, color or index.lua
 * BuyOne_Ripple edit per track when selected item length changes (settings inside).lua
 * BuyOne_Split grouped items keeping splits in the same group as the originals.lua
