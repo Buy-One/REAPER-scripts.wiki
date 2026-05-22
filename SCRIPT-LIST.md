@@ -1,4 +1,4 @@
-## 299 (not counting individual scripts of META packages) ([download all](https://github.com/Buy-One/REAPER-scripts/archive/refs/heads/main.zip))
+## 300 (not counting individual scripts of META packages) ([download all](https://github.com/Buy-One/REAPER-scripts/archive/refs/heads/main.zip))
 
 
 ### [Automation items](https://github.com/Buy-One/REAPER-scripts/tree/main/Automation%20items)
@@ -401,6 +401,7 @@
 * BuyOne_Insert multiple new tracks automatically sending them to tracks specified in the settings.lua
 * BuyOne_Insert new track automatically sending it to tracks specified in the settings.lua
 * BuyOne_Load and save track template (enhanced).lua
+* BuyOne_Lock track order.lua
 * BuyOne_Mute empty tracks with FX and optionally set their FX offline (guide inside).lua
 * BuyOne_Navigate to track send destination or receive source track via menu.lua
 * BuyOne_Save track template with items selected or within time selection.lua
