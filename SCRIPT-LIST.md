@@ -1,4 +1,4 @@
-## 301 (not counting individual scripts of META packages) ([download all](https://github.com/Buy-One/REAPER-scripts/archive/refs/heads/main.zip))
+## 303 (not counting individual scripts of META packages) ([download all](https://github.com/Buy-One/REAPER-scripts/archive/refs/heads/main.zip))
 
 
 ### [Automation items](https://github.com/Buy-One/REAPER-scripts/tree/main/Automation%20items)
@@ -140,6 +140,7 @@
 	* BuyOne_(Un)Hide or (un)lock lanes of selected markers, regions or all (visible) lanes_META.lua (18)
 	* BuyOne_Cycle visible Ruler lanes up or down_META.lua (2)
 	* BuyOne_Deselect all markers or regions on the lanes of visible selected regions or markers_META.lua (2)
+	* BuyOne_Go to next;previous marker;region on the same lane or selected_META.lua (10)
 	* BuyOne_Hide and deselect selected markers, regions.lua
 	* BuyOne_Insert marker or region on a new lane_META.lua (8)
 	* BuyOne_Insert marker or region on the lane of the first visible selected marker and-or region_META.lua (6)
@@ -151,6 +152,7 @@
 	* BuyOne_Show next or previous non-empty ruler lane, hide others_META.lua (2)
 	* BuyOne_Sort visible Ruler lanes by the earliest visible marker, region_META.lua (2)
 	* BuyOne_Swap visible selected markers and regions between two non-locked lanes.lua
+	* BuyOne_Toggle exclusive visibility of Ruler lanes_META.lua (8)
 
 ***
 
