@@ -1,4 +1,4 @@
-## 308 (not counting individual scripts of META packages) ([download all](https://github.com/Buy-One/REAPER-scripts/archive/refs/heads/main.zip))
+## 309 (not counting individual scripts of META packages) ([download all](https://github.com/Buy-One/REAPER-scripts/archive/refs/heads/main.zip))
 
 
 ### [Automation items](https://github.com/Buy-One/REAPER-scripts/tree/main/Automation%20items)
@@ -173,6 +173,7 @@
 * BuyOne_Convert selected notes to dotted (settings inside).lua
 * BuyOne_Copy or Move all notes and-or other MIDI events to specified MIDI channels.lua
 * BuyOne_Copy or Move selected notes and-or other MIDI events in visible lanes to specified MIDI channels.lua
+* BuyOne_Create rectangular segment in time selection in current CC lane.lua
 * BuyOne_Exclusively select note under mouse cursor.lua
 * BuyOne_Insert note at constant velocity depending on dummy toggle scripts.lua
 * BuyOne_Insert note at constant velocity set via a dialogue (guide inside).lua
