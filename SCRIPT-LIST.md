@@ -1,4 +1,4 @@
-## 309 (not counting individual scripts of META packages) ([download all](https://github.com/Buy-One/REAPER-scripts/archive/refs/heads/main.zip))
+## 314 (not counting individual scripts of META packages) ([download all](https://github.com/Buy-One/REAPER-scripts/archive/refs/heads/main.zip))
 
 
 ### [Automation items](https://github.com/Buy-One/REAPER-scripts/tree/main/Automation%20items)
@@ -58,7 +58,6 @@
 * BuyOne_Move selected take FX up in the chain.lua
 * BuyOne_ReaControlMIDI navigate banks, programs_META.lua (12 or 15 depending on REAPER build)
 * BuyOne_Load FX chain on selected objects via file dialogue (guide inside).lua
-* BuyOne_Restore FX windows after screenset change (see settings).lua
 * BuyOne_Simplify FX names.lua
 * BuyOne_Shift RS5k instrument note map on track by semitones.lua
 * BuyOne_Shift RS5k instrument note map on track by white keys.lua
@@ -66,6 +65,15 @@
 * BuyOne_Toggle (Un)Bypass input FX for selected tracks_META.lua (27)
 * BuyOne_Toggle bypass;offline state of all FX in a focused;selected item;take + visual indication (guide inside).lua
 * BuyOne_Update FX chain at object selection when one FX window at a time enabled.lua
+
+	#### [_BuyOne_FX Windows_](https://github.com/Buy-One/REAPER-scripts/tree/main/FX/BuyOne_FX%20Windows)
+
+	* BuyOne_FX windows - align all open with the focused in the Z-order.lua
+	* BuyOne_FX windows - focus next;previous_META.lua (25)
+	* BuyOne_FX windows - store and toggle show windows set_META.lua (17)
+	* BuyOne_FX windows - toggle show windows - SETTINGS.lua
+	* BuyOne_FX windows of selected objects - store and toggle show windows set_META.lua (17)
+	* BuyOne_Restore FX windows after screenset change (see settings).lua
 
 	#### [_BuyOne_FX preset navigation_](https://github.com/Buy-One/REAPER-scripts/tree/main/FX/BuyOne_FX%20preset%20navigation)
 
