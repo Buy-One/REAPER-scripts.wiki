@@ -1,4 +1,4 @@
-## 316 (not counting individual scripts of META packages) ([download all](https://github.com/Buy-One/REAPER-scripts/archive/refs/heads/main.zip))
+## 317 (not counting individual scripts of META packages) ([download all](https://github.com/Buy-One/REAPER-scripts/archive/refs/heads/main.zip))
 
 
 ### [Automation items](https://github.com/Buy-One/REAPER-scripts/tree/main/Automation%20items)
@@ -415,6 +415,7 @@
 * BuyOne_Automatically increase height of selected tracks, decrease others'.lua
 * BuyOne_Create bus track for selected tracks.lua
 * BuyOne_Delete lanes of selected items on selected tracks.lua
+* BuyOne_Delete last touched fixed item lane.lua
 * BuyOne_Delete playing fixed lanes on selected tracks.lua
 * BuyOne_Insert multiple new tracks automatically sending them to tracks specified in the settings.lua
 * BuyOne_Insert new track automatically sending it to tracks specified in the settings.lua
