@@ -1,4 +1,4 @@
-## 319 (not counting individual scripts of META packages) ([download all](https://github.com/Buy-One/REAPER-scripts/archive/refs/heads/main.zip))
+## 321 (not counting individual scripts of META packages) ([download all](https://github.com/Buy-One/REAPER-scripts/archive/refs/heads/main.zip))
 
 
 ### [Automation items](https://github.com/Buy-One/REAPER-scripts/tree/main/Automation%20items)
@@ -188,6 +188,8 @@
 * BuyOne_Insert note at constant velocity set via a dialogue (guide inside).lua
 * BuyOne_Insert note by grid every X grid division.lua
 * BuyOne_Insert or edit MIDI event at edit cursor (see settings).lua
+* BuyOne_MIDI Editor Event filter presets menu.lua
+* BuyOne_MIDI Editor Event filter presets_META.lua (16)
 * BuyOne_Move edit cursor to next selected note end.lua
 * BuyOne_Move edit cursor to next selected note start.lua
 * BuyOne_Move edit cursor to previous selected note end.lua
