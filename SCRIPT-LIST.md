@@ -1,4 +1,4 @@
-## 321 (not counting individual scripts of META packages) ([download all](https://github.com/Buy-One/REAPER-scripts/archive/refs/heads/main.zip))
+## 322 (not counting individual scripts of META packages) ([download all](https://github.com/Buy-One/REAPER-scripts/archive/refs/heads/main.zip))
 
 
 ### [Automation items](https://github.com/Buy-One/REAPER-scripts/tree/main/Automation%20items)
@@ -101,6 +101,7 @@
 
 ### [Item editing](https://github.com/Buy-One/REAPER-scripts/tree/main/Item%20editing)
 
+* BuyOne_Adjust take pitch without preserving length (mousewheel).lua
 * BuyOne_Create pitch-rate (vari-speed) take envelope and render to new take.lua
 * BuyOne_Delete selected item(s) and select next or previous (settings inside).lua
 * BuyOne_Exclusively solo or mute only selected grouped items (settings inside).lua
