@@ -1,4 +1,4 @@
-## 322 (not counting individual scripts of META packages) ([download all](https://github.com/Buy-One/REAPER-scripts/archive/refs/heads/main.zip))
+## 323 (not counting individual scripts of META packages) ([download all](https://github.com/Buy-One/REAPER-scripts/archive/refs/heads/main.zip))
 
 
 ### [Automation items](https://github.com/Buy-One/REAPER-scripts/tree/main/Automation%20items)
@@ -49,6 +49,7 @@
 * BuyOne_Crop sample to selection in focused RS5k instance.lua
 * BuyOne_FX presets menu (guide inside).lua
 * BuyOne_Focused FX parameters manager.lua
+* BuyOne_Freeze selected tracks up to selected or last active FX_META.lua
 * BuyOne_Generate .reabank file from FX preset list.lua
 * BuyOne_Import selected items from Arrange to focused RS5k as velocity layers.lua
 * BuyOne_Insert selected FX or FX chain presets in OR copy focused FX to selected objects.lua
