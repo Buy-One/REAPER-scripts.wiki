@@ -1,4 +1,4 @@
-## 323 (not counting individual scripts of META packages) ([download all](https://github.com/Buy-One/REAPER-scripts/blob/main/BuyOne%20Scripts.zip)
+## 323 (not counting individual scripts of META packages) ([download all](https://github.com/Buy-One/REAPER-scripts/raw/refs/heads/main/BuyOne%20Scripts.zip))
 
 
 ### [Automation items](https://github.com/Buy-One/REAPER-scripts/tree/main/Automation%20items)
