@@ -1,4 +1,4 @@
-## 323 (not counting individual scripts of META packages) ([download all](https://github.com/Buy-One/REAPER-scripts/raw/refs/heads/main/BuyOne%20Scripts.zip))
+## 325 (not counting individual scripts of META packages) ([download all](https://github.com/Buy-One/REAPER-scripts/raw/refs/heads/main/BuyOne%20Scripts.zip))
 
 
 ### [Automation items](https://github.com/Buy-One/REAPER-scripts/tree/main/Automation%20items)
@@ -411,6 +411,7 @@
 ### [Tracks](https://github.com/Buy-One/REAPER-scripts/tree/main/Tracks)
 
 * BuyOne_(Re)Store Mixer scroll position per project.lua
+* BuyOne_(Un)Freeze selected tracks (enhanced).lua
 * BuyOne_Adjust track pan and volume at selected resolution with mousewheel.lua
 * BuyOne_Adjust track pan at selected resolution with mousewheel.lua
 * BuyOne_Adjust track volume at selected resolution with mousewheel.lua
@@ -423,6 +424,7 @@
 * BuyOne_Delete lanes of selected items on selected tracks.lua
 * BuyOne_Delete last touched fixed item lane.lua
 * BuyOne_Delete playing fixed lanes on selected tracks.lua
+* BuyOne_Extract frozen FX chains to a new track.lua
 * BuyOne_Insert multiple new tracks automatically sending them to tracks specified in the settings.lua
 * BuyOne_Insert new track automatically sending it to tracks specified in the settings.lua
 * BuyOne_Load and save track template (enhanced).lua
