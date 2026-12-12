@@ -1,4 +1,4 @@
-## 325 (not counting individual scripts of META packages). Download all [as regular zip](https://github.com/Buy-One/REAPER-scripts/raw/refs/heads/main/BuyOne%20Scripts.zip) or as [REAPER package](https://github.com/Buy-One/REAPER-scripts/raw/refs/heads/main/BuyOne%20Scripts.ReaperPkg)
+## 326 (not counting individual scripts of META packages). Download all [as regular zip](https://github.com/Buy-One/REAPER-scripts/raw/refs/heads/main/BuyOne%20Scripts.zip) or as [REAPER package](https://github.com/Buy-One/REAPER-scripts/raw/refs/heads/main/BuyOne%20Scripts.ReaperPkg)
 
 
 ### [Automation items](https://github.com/Buy-One/REAPER-scripts/tree/main/Automation%20items)
@@ -162,6 +162,7 @@
 	* BuyOne_Move visible selected markers and regions to a new lane_META.lua (2)
 	* BuyOne_Ruler lane aware region navigation_META.lua (22)
 	* BuyOne_Save, recall or hide Ruler lanes visibility sets_META.lua (25)
+	* BuyOne_Set lane of first visible selected marker;region as default for new markers;regions;both_META.lua (5)
 	* BuyOne_Set loop points, time selection between first and last visible selected marker or region_META.lua (2)
 	* BuyOne_Show next or previous non-empty ruler lane, hide others_META.lua (2)
 	* BuyOne_Sort visible Ruler lanes by the earliest visible marker, region_META.lua (2)
