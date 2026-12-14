@@ -1,4 +1,4 @@
-## 326 (not counting individual scripts of META packages). Download all [as regular zip](https://github.com/Buy-One/REAPER-scripts/raw/refs/heads/main/BuyOne%20Scripts.zip) or as [REAPER package](https://github.com/Buy-One/REAPER-scripts/raw/refs/heads/main/BuyOne%20Scripts.ReaperPkg)
+## 327 (not counting individual scripts of META packages). Download all [as regular zip](https://github.com/Buy-One/REAPER-scripts/raw/refs/heads/main/BuyOne%20Scripts.zip) or as [REAPER package](https://github.com/Buy-One/REAPER-scripts/raw/refs/heads/main/BuyOne%20Scripts.ReaperPkg)
 
 
 ### [Automation items](https://github.com/Buy-One/REAPER-scripts/tree/main/Automation%20items)
@@ -64,6 +64,7 @@
 * BuyOne_Shift RS5k instrument note map on track by white keys.lua
 * BuyOne_Temporary FX presets.lua
 * BuyOne_Toggle (Un)Bypass input FX for selected tracks_META.lua (27)
+* BuyOne_Toggle bypass of all parameter modulation in focused FX.lua
 * BuyOne_Toggle bypass;offline state of all FX in a focused;selected item;take + visual indication (guide inside).lua
 * BuyOne_Update FX chain at object selection when one FX window at a time enabled.lua
 
